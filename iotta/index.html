@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500&display=swap" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&    display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- <link rel="stylesheet" href="owlcarousel/owl.carousel.min.css">
+    <link rel="stylesheet" href="owlcarousel/owl.theme.default.min.css">
+    <script src="jquery.min.js"></script>
+    <script src="./assets/owlcarousel/owl.carousel.min.js"></script> -->
+</head>
+<body>
+    <header>
+        <div class="free-shipping">
+          <span>Free Shipping 2 days</span>
+          <button>Shop Now</button>
+        </div>
+        <div class="top-banner">
+          <div class="container-xxl navbar">  
+            <div class="logo-area">
+            <img class="logo" src="./assets/images/IO Logo.png" alt="logo">
+            <span>About us</span>
+            <span>Contact</span>
+            </div>
+            <div class="cart-area">
+                <a data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+                    <i class="fa-solid fa-cart-shopping text-black"></i>
+                  </a>
+            </div>
+          </div>
+        </div>
+    </header>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasExampleLabel">Your Cart</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <hr style="margin-top: 2px;"/>
+  <div class="offcanvas-body">
+    <h1>The clean air <span>you deserve.</span></h1>
+    <div class="cart-items">
+        <img src="./assets/images/product1.png" alt="">
+        <div>
+        <div class="cart-items-title">
+            <div>
+                <h6>iOTTA Air - 2 units</h6>
+                <p>Includes a 6mo. filter</p>
+            </div>
+            <div class="price"><p><del>$1698</del> $1503</p></div>
+        </div>
+            <div class="quantity-container">
+            <div>
+            <button class="btn" id="decrease">−</button>
+            <input type="text" id="quantity" class="quantity" value="1" readonly />
+            <button class="btn" id="increase">+</button>
+            </div>
+            <span>Remove</span>
+          </div>
+        </div>
+    </div>
+  </div>
+</div>
+          
+    <div class="container-xxl banner">
+          <img src="./assets/images/A5 (6).png" alt="product image">
+      <div class="banner-content">
+          <h1>Improve your life with iOTTA <span>air purifier</span></h1>
+          <div class="mt-5">
+          <span class="icons"><i class="fa-solid fa-virus-covid"></i> Virus</span>
+          <span class="icons"><i class="fa-solid fa-bacterium"></i> Bacteria</span>
+          <span class="icons"><i class="fa-solid fa-virus-covid"></i> Dust</span>
+          <span class="icons"><i class="fa-solid fa-bacterium"></i> Pollen</span>
+          <span class="icons"><i class="fa-solid fa-cloud"></i> Smoke</span>
+          </div>
+          <p>Timeless design or futuristic backlit keyboard? No matter what you prefer we got you covered</p>
+          <button><i class="fa-solid fa-wind"></i> Buy now</button>
+      </div>
+    </div>
+
+    <div class="features">
+        <h5>Improved air quality and peace of mind for you and your family</h5>
+        <p>Compared to traditional purifiers, our HEPA filters destroy the broadest range of pollutants, including SARS-CoV-2 & organic chemicals.</p>
+        <img class="virus" src="./assets/images/Layer 12.png" alt="virus">
+        <img class="bacteria" src="./assets/images/Layer 8.png" alt="bacteria">
+    </div>
+
+    <div class="container-lg product-showcase">
+        <p class="products-title"><span>Bundle & save.</span> 100% refundable.</p>
+    <div class="products-grid">
+      <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 48m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product1.png" alt="Product 1" />
+        <h5>iOTTA Air - 2 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">BUY NOW</button>
+      </div>
+      <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 72m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product2.png" alt="Product 2" />
+        <h5>iOTTA Air - 3 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">BUY NOW</button>
+      </div>
+      <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 96m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product3.png" alt="Product 3" />
+        <h5>iOTTA Air - 4 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">BUY NOW</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Carousel -->
+  <div id="carouselExampleIndicators" class="carousel slide mobile-carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 48m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product1.png" alt="Product 1" />
+        <h5>iOTTA Air - 2 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button>BUY NOW</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+        <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 72m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product2.png" alt="Product 2" />
+        <h5>iOTTA Air - 3 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button>BUY NOW</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+        <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 96m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product3.png" alt="Product 3" />
+        <h5>iOTTA Air - 4 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button>BUY NOW</button>
+      </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+    <div class="partners">
+        <p>Leading publishers writing about iOTTA</p>
+        <div class="partner-logos">
+            <img style="width: 95px;" src="./assets/images/svgexport-3.png" alt="Forbes">
+            <img src="./assets/images/svgexport-4.png" alt="TechCrunch">
+            <img src="./assets/images/svgexport-5.png" alt="Wired">
+            <img style="width: 50px;" src="./assets/images/svgexport-6.png" alt="Wired">
+            <img src="./assets/images/svgexport-9.png" alt="Wired">
+            <img style="width: 84px;" src="./assets/images/svgexport-10.png" alt="Wired">
+            <img src="./assets/images/svgexport-11.png" alt="Wired">
+            <img src="./assets/images/svgexport-12.png" alt="Wired">
+            <img style="width: 34px;" src="./assets/images/svgexport-8.png" alt="Wired">
+        </div>
+    </div>
+
+    <div class="services">
+        <div class="service-item">
+            <div class="items">
+            <i class="fa-solid fa-earth-europe"></i>
+            <div>
+                <span>Destroys SARS-CoV-2</span>
+                <p>PECO tech destroys SARS-CoV-2 by over 99% in under 1 hour.</p>
+            </div>
+            </div>
+            <div class="items">
+            <div class="devider me-4"></div>
+            <i class="fa-solid fa-truck"></i>
+            <div>
+                <span>Filter auto-refills</span>
+                <p>Filters ship automatically to you when you need them. We cover shipping.</p>
+            </div>
+            </div>
+            <div class="devider"></div>
+            <div class="items">
+            <i class="fa-solid fa-calendar-week"></i>
+            <div>
+                <span>Ozone-free</span>
+                <p>Not only do our air purifiers not emit ozone, they destroy it.</p>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-xxl banner-two">
+          <img src="./assets/images/A5 (3).png" alt="product image">
+      <div class="banner-content">
+          <h1>The path to <span>clean air, now with advanced sensing</span></h1>
+          <p>Timeless design or futuristic backlit keyboard? No matter what you prefer we got you covered</p>
+          <button><i class="fa-solid fa-wind"></i> Get purifair now</button>
+      </div>
+    </div>
+
+    <div class="virus-items">
+        <span>Molekule destroys the widest range of pollutants</span>
+        <p>Including SARS-CoV-2 & organic chemicals, compared to traditional purifiers.</p>
+
+    <section class="products">
+    <div class="product-card">
+      <img src="./assets/images/image 31.png" alt="Product 1">
+      <h3>Pollen</h3>
+      <p>Say goodbye to the itchy eyes, runny nose and non-stop sneezing you suffer through every hayfever season.</p>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/images/image 28.png" alt="Product 2">
+      <h3>Pollutants</h3>
+      <p>Prevent breathing in tobacco and cigarette smoke that can result in the development of chronic diseases.</p>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/images/image 30.png" alt="Product 3">
+      <h3>Allergens</h3>
+      <p>Eliminate viruses and bacteria in the air, preventing airborne infections and safeguarding your health.</p>
+    </div>
+
+    <div class="product-card">
+      <img src="./assets/images/image 29.png" alt="Product 4">
+      <h3>Bacterial Virus</h3>
+      <p>Dust, cooking smoke and plastic fumes, among other pollutants, can all trigger negative reactions in the human body. PURIFAIR will take care of that.</p>
+    </div>
+  </section>
+
+  <section class="products-details">
+    <div class="items">
+      <span>SARS</span>
+      <p>Anti-viral rate:</p>
+      <h6>99.58%</h6>
+    </div>
+
+    <div class="items">
+      <span>H1N1</span>
+      <p>Anti-viral rate:</p>
+      <h6>99.91%</h6>
+    </div>
+
+    <div class="items">
+      <span>H7N9</span>
+      <p>Anti-viral rate:</p>
+      <h6>99.98%</h6>
+    </div>
+
+    <div class="items">
+      <span>Covid</span>
+      <p>Anti-viral rate:</p>
+      <h6>99.07%</h6>
+    </div>
+  </section>
+    </div>
+
+    <div class="video-area">
+        <span>Protect yourself</span>
+        <h4>And those around you</h4>
+        <p>PURIFAIR will remove bad pollutants from the air, clear smoke, support your allergies and allow you to breathe easy anywhere you go.</p>
+
+        <video width="100%" height="400" controls>
+            <source src="./assets/images//How Do Antibiotics Kill Bacteria_.mp4" type="video/mp4">
+        </video>
+
+    <section class="products">
+    <div class="product-card">
+      <i class="fa-solid fa-earth-europe"></i>
+      <h3>Relieve Allergies</h3>
+      <p>Say goodbye to the itchy eyes, runny nose and non-stop sneezing you suffer through every hayfever season.</p>
+    </div>
+
+    <div class="product-card">
+      <i class="fa-solid fa-truck"></i>
+      <h3>Protect Yourself From Smoke</h3>
+      <p>Prevent breathing in tobacco and cigarette smoke that can result in the development of chronic diseases.</p>
+    </div>
+
+    <div class="product-card">
+      <i class="fa-solid fa-calendar-week"></i>
+      <h3>Remove Viruses & Bacteria</h3>
+      <p>Eliminate viruses and bacteria in the air, preventing airborne infections and safeguarding your health.</p>
+    </div>
+
+    <div class="product-card">
+      <i class="fa-solid fa-earth-europe"></i>
+      <h3>Destroy Pollutants</h3>
+      <p>Dust, cooking smoke and plastic fumes, among other pollutants, can all trigger negative reactions in the human body. PURIFAIR will take care of that.</p>
+    </div>
+    </section>
+    <button><i class="fa-solid fa-wind"></i> Get purifair now</button>
+    </div>
+
+    <div class="banner-two black-section bg-black">
+      <div class="banner-content">
+          <img class="logo" src="./assets/images/IO WLogo.png" alt="">
+          <h1 class="text-white"><span class="text-white">Perfect</span> for <span class="text-white">every Room in</span> your house</h1>
+          <p class="text-white">Timeless design or futuristic backlit keyboard? No matter what you prefer we got you covered</p>
+          <button class="bg-white text-black"><i class="fa-solid fa-wind"></i> Get purifair now</button>
+      </div>
+          <img src="./assets/images/Render 2 1.png" alt="product image">
+    </div>
+
+    <div class="fullimg-banner">
+        <img src="./assets/images/image 22.png" alt="">
+        <div class="banner-text">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <div>
+                <h3>Create a Healthy Working Environment</h3>
+                <p>We spend several hours per day working in the office. Is poor indoor air quality leaving you feeling tired and sluggish and dragging down your productivity? With PURIFAIR, you can remove pollutants and perform better at work.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="fnqs">
+        <span>FREQUENTLY</span>
+        <h4>ASKED QUESTIONS</h4>
+
+        <div class="col-lg-8 col-md-12 col-sm-12 fnqs-accordion">
+
+                    <div class="accordion accordion-flush" id="accordionFlushExample">
+                        <div class="accordion-item mt-5">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseOne" aria-expanded="false"
+                                    aria-controls="flush-collapseOne">
+                                    Do you offer free 2-day shipping?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">Yes! We offer FREE 2-DAY SHIPPING on all orders in the USA, which you can track as soon as it leaves our warehouse until it arrives at your door.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item mt-2 ">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                                    aria-controls="flush-collapseTwo">
+                                    Where are you based?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">We are based in Pakistan.However, our services/products are available online, so we proudly serve customers from anywhere in the world.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item mt-2">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseThree" aria-expanded="false"
+                                    aria-controls="flush-collapseThree">
+                                    How much area does it cover?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">The coverage area depends on the model you choose. On average, our product efficiently covers up to [X] square feet, ensuring optimal performance for small to large rooms.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item mt-2">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseFour" aria-expanded="false"
+                                    aria-controls="flush-collapseFour">
+                                    How do you clean purifair?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseFour" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">Cleaning your Purifair is simple and hassle-free. Gently wipe the exterior with a soft, dry cloth to remove dust. For the air outlet and inlet, use a small brush or compressed air to clear any debris. The internal filter should not be washed — instead, replace it as recommended to maintain optimal performance.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item mt-2">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseFive" aria-expanded="false"
+                                    aria-controls="flush-collapseFive">
+                                    What are the dimensions of the product?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseFive" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">The exact dimensions vary slightly by model, but on average, Purifair measures approximately [insert width] x [insert height] x [insert depth] cm/inches. Its compact and lightweight design makes it easy to place anywhere — whether on a desk, shelf, or bedside table — without taking up much space.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item mt-2 mb-5 ">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button bg-transparent collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseSix" aria-expanded="false"
+                                    aria-controls="flush-collapseSix">
+                                    Does it produce ozone?
+                                </button>
+                            </h2>
+                            <div id="flush-collapseSix" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">No, Purifair does not produce ozone. It uses advanced filtration and purification technology that is completely ozone-free and safe for continuous indoor use. You can enjoy cleaner, fresher air without any harmful byproducts.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </div>
+
+    <div class="fullimg-banner">
+        <img src="./assets/images/Rectangle 5.png" alt="">
+        <div class="banner-content">
+          <img class="logo" src="./assets/images/IO WLogo.png" alt="">
+          <h1 class="text-white"><span class="text-white">Perfect</span> for <span class="text-white">every Room in</span> your house</h1>
+          <p class="text-white">Timeless design or futuristic backlit keyboard? No matter what you prefer we got you covered</p>
+          <button class="bg-white text-black"><i class="fa-solid fa-wind"></i> GET PURIFIER NOW</button>
+      </div>
+    </div>
+
+    <div class="container product-showcase">
+        <p class="products-title"><span>Bundle & save.</span> 100% refundable.</p>
+    <div class="products-grid">
+      <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 48m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product1.png" alt="Product 1" />
+        <h5>iOTTA Air - 2 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">BUY NOW</button>
+      </div>
+      <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 72m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product2.png" alt="Product 2" />
+        <h5>iOTTA Air - 3 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">BUY NOW</button>
+      </div>
+      <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 96m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product3.png" alt="Product 3" />
+        <h5>iOTTA Air - 4 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button data-bs-toggle="offcanvas" href="#offcanvasExample" role="button" aria-controls="offcanvasExample">BUY NOW</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Carousel -->
+  <div id="carouselExampleIndicators1" class="carousel slide mobile-carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 48m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product1.png" alt="Product 1" />
+        <h5>iOTTA Air - 2 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button>BUY NOW</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+        <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 72m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product2.png" alt="Product 2" />
+        <h5>iOTTA Air - 3 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button>BUY NOW</button>
+      </div>
+      </div>
+      <div class="carousel-item">
+        <div class="products-card">
+        <div class="products-badge">
+            <span class="products-size"><i class="fa-solid fa-wind"></i> 96m₂</span>
+            <span class="products-discount">Save $195</span>
+        </div>
+        <img src="./assets/images/product3.png" alt="Product 3" />
+        <h5>iOTTA Air - 4 units</h5>
+        <p><del>$1698</del> $1503</p>
+        <span>$63/month.*</span>
+        <button>BUY NOW</button>
+      </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators1" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+    <div class="banner-two subscribe">
+          <img src="./assets/images/A5 (4) 1.png" alt="product image">
+      <div class="banner-content">
+          <h1><span>Let's</span> stay <span>Connected.</span></h1>
+          <p>Sign up to receive our newsletter and exclusive offers.</p>
+          <div>
+          <input type="email" placeholder="Enter your email">
+          <button>SUBSCRIBE <i class="fa-solid fa-paper-plane me-0 ms-2"></i></button>
+          </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+
+        <div class="container-lg">
+
+            <div class="row">
+                <div class="col-sm-3 mb-0 mb-sm-0">
+                    <div class="car">
+                        <div class="card-body foot">
+                            <img src="./assets/images/IO WLogo.png" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="car">
+                        <div class="card-body foot">
+                            <h5 class="card-title mt-1 ms-2 ">Business</h5>
+                            <p class="card-text ms-2 ">Product page</p>
+                            <p class="card-text ms-2 ">About us</p>
+                            <p class="card-text ms-2 ">Contact</p>
+                            <p class="card-text ms-2 ">Press</p>
+                            <p class="card-text ms-2 ">Blog</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="car">
+                        <div class="card-body foot">
+                            <h5 class="card-title mt-1 ms-2 ">Resourses</h5>
+                            <p class="card-text ms-2">Help Center</p>
+                            <p class="card-text ms-2">Returns</p>
+                            <p class="card-text ms-2">Privacy</p>
+                            <p class="card-text ms-2">Terms of Service</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="car">
+                        <div class="card-body foot">
+                            <h5 class="card-title mt-1 ms-2 ">Stay tuned</h5>
+                            <p class="card-text ms-2"><i class="fa-brands fa-facebook"></i> Facebook</p>
+                            <p class="card-text ms-2"><i class="fa-brands fa-instagram"></i> Instagram</p>
+                            <p class="card-text ms-2"><i class="fa-brands fa-twitter"></i> Twitter</p>
+                            <p class="card-text ms-2"><i class="fa-brands fa-linkedin"></i> Linkedin</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="allrights">
+      <span>© 2022 iOTTA. All rights reserved.</span>
+    </div>
+
+
+
+<script>
+    const quantityInput = document.getElementById("quantity");
+    const increaseBtn = document.getElementById("increase");
+    const decreaseBtn = document.getElementById("decrease");
+
+    increaseBtn.addEventListener("click", () => {
+      let value = parseInt(quantityInput.value);
+      quantityInput.value = value + 1;
+    });
+
+    decreaseBtn.addEventListener("click", () => {
+      let value = parseInt(quantityInput.value);
+      if (value > 1) {
+        quantityInput.value = value - 1;
+      }
+    });
+  </script>
+
+</body>
+</html>
